@@ -70,12 +70,15 @@ p.profile-bio {
     color: var(--color-white);
 }
 
-a {
+.profile-links a {
+    display: block;
     background-color: var(--color-grey-700);
     padding: 12px;
     margin-top: 12px;
     border-radius: 8px;
     font-weight: var(--font-weight-700);
+    color: var(--color-white);
+    text-decoration: none;
 }
 
 a:hover {
@@ -83,12 +86,6 @@ a:hover {
     cursor: pointer
 }
 
-a {
-    color: var(--color-white);
-    text-decoration: none;
-}
-
 footer {
     color: var(--color-white);
 }
-

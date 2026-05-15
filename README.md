@@ -8,7 +8,7 @@ This is a social links profile component built with HTML and CSS
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![](./screenshot.png)
 
 ### Links
 - Solution URL: https://github.com/kenwoodly/social-links-profile-main

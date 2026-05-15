@@ -70,11 +70,7 @@ p.profile-bio {
     color: var(--color-white);
 }
 
-ul {
-    list-style-type: none;
-}
-
-li {
+a {
     background-color: var(--color-grey-700);
     padding: 12px;
     margin-top: 12px;
@@ -82,7 +78,7 @@ li {
     font-weight: var(--font-weight-700);
 }
 
-li:hover {
+a:hover {
     background-color: var(--color-green);
     cursor: pointer
 }
